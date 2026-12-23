@@ -1,0 +1,6 @@
+method,params_M,weight_MB_fp32,GFLOPs,cpu_ms_median,cpu_ms_mean
+Ours (plain),0.158,0.63,8.98,91.5,91.0
+Ours (skip),0.1857,0.74,12.65,169.5,169.3
+DenseFuse,0.0742,0.3,54.06,428.0,427.7
+IFCNN,0.0836,0.33,79.63,474.7,470.0
+SeAFusion,0.1669,0.67,101.99,1007.7,1025.6
